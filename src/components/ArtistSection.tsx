@@ -1,0 +1,79 @@
+import { motion } from "framer-motion";
+import { Instagram, Star } from "lucide-react";
+
+const skills = ["All kinds of Makeup", "Hairstyling & Hairdo", "Henna / Mehndi", "Saree Draping & Jewellery"];
+
+const ArtistSection = () => (
+  <section className="section-padding bg-card">
+    <div className="container max-w-5xl mx-auto">
+      <div className="text-center mb-14">
+        <p className="section-subtitle">Your Artist</p>
+        <h2 className="text-3xl md:text-4xl font-display font-bold text-foreground">
+          Meet <span className="text-accent-gradient">Priya</span>
+        </h2>
+      </div>
+      <div className="grid md:grid-cols-5 gap-10 items-center">
+        <motion.div
+          initial={{ opacity: 0, scale: 0.95 }}
+          whileInView={{ opacity: 1, scale: 1 }}
+          viewport={{ once: true }}
+          className="md:col-span-2"
+        >
+          <div className="relative">
+            <img
+              src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=600&h=700&fit=crop"
+              alt="Priya - Beauty Expert"
+              className="rounded-2xl w-full object-cover shadow-lg"
+              loading="lazy"
+            />
+            <div className="absolute -bottom-5 -right-5 bg-card rounded-xl shadow-lg p-4 flex items-center gap-2 border border-border">
+              <div className="flex gap-0.5">
+                {[...Array(5)].map((_, i) => (
+                  <Star key={i} className="w-4 h-4 fill-primary text-primary" />
+                ))}
+              </div>
+              <span className="text-sm font-semibold text-foreground">100+ clients</span>
+            </div>
+          </div>
+        </motion.div>
+        <motion.div
+          initial={{ opacity: 0, x: 30 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true }}
+          className="md:col-span-3"
+        >
+          <h3 className="text-3xl font-display font-bold text-foreground mb-1">Priya</h3>
+          <p className="text-primary text-sm font-medium mb-6">Founder & Lead Artist</p>
+          <p className="text-muted-foreground leading-relaxed mb-6 text-base">
+            With a passion for making every client feel their most beautiful, Priya specializes in bridal and event beauty services. From traditional South Asian bridal looks to modern glam, she brings years of expertise directly to your home in Edmonton, Alberta.
+          </p>
+          <div className="grid grid-cols-2 gap-3 mb-8">
+            {skills.map((s) => (
+              <div key={s} className="bg-background border border-border rounded-xl px-4 py-3 text-sm text-foreground font-medium text-center">
+                {s}
+              </div>
+            ))}
+          </div>
+          <div className="flex flex-col sm:flex-row gap-4">
+            <a
+              href="https://instagram.com/purebeautybypriya"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 border border-border text-foreground px-6 py-3 rounded-full text-sm font-medium hover:bg-background transition-colors"
+            >
+              <Instagram className="w-4 h-4" /> @purebeautybypriya
+            </a>
+            <a
+              href="#contact"
+              className="accent-gradient text-primary-foreground px-6 py-3 rounded-full text-sm font-medium text-center hover:opacity-90 transition-opacity"
+            >
+              Book with Priya
+            </a>
+          </div>
+        </motion.div>
+      </div>
+    </div>
+  </section>
+);
+
+export default ArtistSection;
