@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import logo from "@/assets/logo.png";
 
 const LoadingScreen = () => {
   const [progress, setProgress] = useState(0);
@@ -32,9 +33,9 @@ const LoadingScreen = () => {
               initial={{ opacity: 0, scale: 0 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.5 }}
-              className="w-16 h-16 rounded-2xl accent-gradient flex items-center justify-center text-primary-foreground font-bold text-2xl font-display shadow-[0_8px_40px_rgba(184,134,11,0.3)]"
+              className="w-20 h-20 rounded-full overflow-hidden shadow-[0_8px_40px_rgba(184,134,11,0.3)]"
             >
-              PB
+              <img src={logo} alt="Pure Beauty by Priya" className="w-full h-full object-cover" />
             </motion.div>
             <motion.div
               initial={{ opacity: 0, y: 10 }}

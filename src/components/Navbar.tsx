@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import logo from "@/assets/logo.png";
 
 const navLinks = [
   { label: "Services", href: "#services" },
@@ -29,9 +30,7 @@ const Navbar = () => {
     >
       <div className="container max-w-6xl mx-auto flex items-center justify-between h-16 px-6">
         <a href="#" className="flex items-center gap-2">
-          <div className="w-9 h-9 rounded-lg accent-gradient flex items-center justify-center text-primary-foreground font-bold text-sm font-display">
-            PB
-          </div>
+          <img src={logo} alt="Pure Beauty by Priya" className="w-9 h-9 rounded-full object-cover" />
           <span className="font-display font-bold text-foreground text-lg">Pure Beauty</span>
         </a>
 
