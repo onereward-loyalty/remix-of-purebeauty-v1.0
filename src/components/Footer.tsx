@@ -7,7 +7,7 @@ const Footer = () => (
       <div className="grid md:grid-cols-3 gap-8 mb-8">
         <div>
           <div className="flex items-center gap-2 mb-4">
-            <div className="w-9 h-9 rounded-lg accent-gradient flex items-center justify-center text-primary-foreground font-bold text-sm font-display">PB</div>
+            <img src={logo} alt="Pure Beauty by Priya" className="w-9 h-9 rounded-full object-cover" />
             <span className="font-display font-bold text-lg">Pure Beauty</span>
           </div>
           <p className="text-background/60 text-sm leading-relaxed">Premium at-home beauty services in Edmonton, Alberta. Bringing luxury beauty to your doorstep.</p>
