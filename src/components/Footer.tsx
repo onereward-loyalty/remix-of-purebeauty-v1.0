@@ -1,4 +1,5 @@
 import { Instagram, Phone, Mail } from "lucide-react";
+import logo from "@/assets/logo.png";
 
 const Footer = () => (
   <footer className="bg-foreground text-background py-12 px-6">
