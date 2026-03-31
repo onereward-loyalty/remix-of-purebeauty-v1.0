@@ -30,7 +30,7 @@ const Navbar = () => {
     >
       <div className="container max-w-6xl mx-auto flex items-center justify-between h-16 px-6">
         <a href="#" className="flex items-center gap-2">
-          <img src={logo} alt="Pure Beauty by Priya" className="w-9 h-9 rounded-full object-cover" />
+          <img src={logo} alt="Pure Beauty by Priya" className="w-12 h-12 rounded-full object-cover" />
           <span className="font-display font-bold text-foreground text-lg">Pure Beauty</span>
         </a>
 

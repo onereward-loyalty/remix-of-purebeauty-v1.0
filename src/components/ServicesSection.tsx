@@ -10,6 +10,10 @@ import garlands1 from "@/assets/garlands-1.jpg";
 import garlands2 from "@/assets/garlands-2.jpg";
 import outfitStyling1 from "@/assets/outfit-styling-1.jpg";
 import outfitStyling2 from "@/assets/outfit-styling-2.jpg";
+import hairStyling1 from "@/assets/hair-styling-1.jpg";
+import hairStyling2 from "@/assets/hair-styling-2.jpg";
+import jewellery1 from "@/assets/jewellery-1.jpg";
+import jewellery2 from "@/assets/jewellery-2.jpg";
 
 const services = [
   {
@@ -43,6 +47,19 @@ const services = [
     desc: "Professional outfit styling and coordination to ensure your entire look is cohesive and stunning",
     images: [outfitStyling1, outfitStyling2],
     time: "1-2 hrs",
+  },
+  {
+    title: "Hairstyling & Hairdo",
+    desc: "Elegant bridal and party hairstyles including updos, curls, braids, and trending looks for every occasion",
+    images: [hairStyling1, hairStyling2],
+    time: "1-2 hrs",
+  },
+  {
+    title: "Jewellery Rentals",
+    desc: "Stunning bridal and party jewellery sets available for rent — necklaces, earrings, maang tikka, and more",
+    images: [jewellery1, jewellery2],
+    time: "Pre-book",
+    badge: "New",
   },
 ];
 
