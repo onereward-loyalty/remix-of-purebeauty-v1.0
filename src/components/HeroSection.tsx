@@ -1,13 +1,20 @@
 import { motion } from "framer-motion";
+import bridalMakeup from "@/assets/bridal-makeup-1.jpg";
+import sareeDraping from "@/assets/saree-draping-2.jpg";
+import garlands from "@/assets/garlands-2.jpg";
+import henna from "@/assets/henna-1.jpg";
+import outfitStyling from "@/assets/outfit-styling-1.jpg";
+import outfitStyling2 from "@/assets/outfit-styling-2.jpg";
+import sareeDraping2 from "@/assets/saree-draping-1.jpg";
 
 const serviceImages = [
-  { label: "Make-up", image: "https://images.unsplash.com/photo-1457972729786-0411a3b2b626?w=400&h=500&fit=crop", rotation: -12 },
-  { label: "Saree Draping", image: "https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=400&h=500&fit=crop", rotation: -3 },
-  { label: "Garlands", image: "https://images.unsplash.com/photo-1512314889357-e157c22f938d?w=400&h=500&fit=crop", rotation: 8 },
-  { label: "Henna", image: "https://images.unsplash.com/photo-1591228127791-8e2eaef098d3?w=400&h=500&fit=crop", rotation: -18 },
-  { label: "Event Decor", image: "https://images.unsplash.com/photo-1519741497674-611481863552?w=400&h=500&fit=crop", rotation: 4 },
-  { label: "Jewellery", image: "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400&h=500&fit=crop", rotation: 10 },
-  { label: "Hairdo", image: "https://images.unsplash.com/photo-1620331311520-246422fd82f9?w=400&h=500&fit=crop", rotation: 15 },
+  { label: "Make-up", image: bridalMakeup, rotation: -12 },
+  { label: "Saree Draping", image: sareeDraping, rotation: -3 },
+  { label: "Garlands", image: garlands, rotation: 8 },
+  { label: "Henna", image: henna, rotation: -18 },
+  { label: "Outfit Styling", image: outfitStyling, rotation: 4 },
+  { label: "Saree Styling", image: sareeDraping2, rotation: 10 },
+  { label: "Fashion", image: outfitStyling2, rotation: 15 },
 ];
 
 // Desktop positions (percentage-based)

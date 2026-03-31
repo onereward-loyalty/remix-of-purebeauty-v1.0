@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { Instagram, Star } from "lucide-react";
+import founderImg from "@/assets/founder.jpg";
 
 const skills = ["All kinds of Makeup", "Hairstyling & Hairdo", "Henna / Mehndi", "Saree Draping & Jewellery"];
 
@@ -21,7 +22,7 @@ const ArtistSection = () => (
         >
           <div className="relative">
             <img
-              src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=600&h=700&fit=crop"
+              src={founderImg}
               alt="Priya - Beauty Expert"
               className="rounded-2xl w-full object-cover shadow-lg"
               loading="lazy"
