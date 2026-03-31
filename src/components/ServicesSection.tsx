@@ -48,6 +48,19 @@ const services = [
     images: [outfitStyling1, outfitStyling2],
     time: "1-2 hrs",
   },
+  {
+    title: "Hairstyling & Hairdo",
+    desc: "Elegant bridal and party hairstyles including updos, curls, braids, and trending looks for every occasion",
+    images: [hairStyling1, hairStyling2],
+    time: "1-2 hrs",
+  },
+  {
+    title: "Jewellery Rentals",
+    desc: "Stunning bridal and party jewellery sets available for rent — necklaces, earrings, maang tikka, and more",
+    images: [jewellery1, jewellery2],
+    time: "Pre-book",
+    badge: "New",
+  },
 ];
 
 const ImageSlider = ({ images, alt }: { images: string[]; alt: string }) => {
