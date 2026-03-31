@@ -1,11 +1,16 @@
 import { motion } from "framer-motion";
+import bridalMakeup from "@/assets/bridal-makeup-1.jpg";
+import henna1 from "@/assets/henna-1.jpg";
+import henna2 from "@/assets/henna-2.jpg";
+import sareeDraping from "@/assets/saree-draping-2.jpg";
+import garlands from "@/assets/garlands-2.jpg";
 
 const galleryImages = [
-  { src: "https://images.unsplash.com/photo-1457972729786-0411a3b2b626?w=600&h=800&fit=crop", alt: "Bridal Makeup Look", span: "row-span-2" },
-  { src: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400&h=500&fit=crop", alt: "Hairstyling", span: "" },
-  { src: "https://images.unsplash.com/photo-1591228127791-8e2eaef098d3?w=400&h=500&fit=crop", alt: "Henna Art", span: "" },
-  { src: "https://images.unsplash.com/photo-1596704017254-9b121068fb31?w=400&h=350&fit=crop", alt: "Party Makeup", span: "" },
-  { src: "https://images.unsplash.com/photo-1519741497674-611481863552?w=400&h=350&fit=crop", alt: "Event Styling", span: "" },
+  { src: bridalMakeup, alt: "Bridal Makeup Look", span: "row-span-2" },
+  { src: henna1, alt: "Henna Art", span: "" },
+  { src: sareeDraping, alt: "Saree Draping", span: "" },
+  { src: henna2, alt: "Mehndi Design", span: "" },
+  { src: garlands, alt: "Flower Garlands", span: "" },
 ];
 
 const GallerySection = () => (

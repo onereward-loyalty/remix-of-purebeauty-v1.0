@@ -1,79 +1,47 @@
 import { motion } from "framer-motion";
 import { Clock, MapPin, ChevronLeft, ChevronRight } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
+import bridalMakeup from "@/assets/bridal-makeup-1.jpg";
+import sareeDraping1 from "@/assets/saree-draping-1.jpg";
+import sareeDraping2 from "@/assets/saree-draping-2.jpg";
+import henna1 from "@/assets/henna-1.jpg";
+import henna2 from "@/assets/henna-2.jpg";
+import garlands1 from "@/assets/garlands-1.jpg";
+import garlands2 from "@/assets/garlands-2.jpg";
+import outfitStyling1 from "@/assets/outfit-styling-1.jpg";
+import outfitStyling2 from "@/assets/outfit-styling-2.jpg";
 
 const services = [
   {
     title: "Bridal & Party Makeup",
     desc: "Complete bridal, engagement, and party makeup with airbrush and HD options, done at your home",
-    images: [
-      "https://images.unsplash.com/photo-1457972729786-0411a3b2b626?w=600&h=450&fit=crop",
-      "https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600&h=450&fit=crop",
-      "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&h=450&fit=crop",
-    ],
+    images: [bridalMakeup],
     time: "2-3 hrs",
     badge: "Most Popular",
   },
   {
     title: "Saree Draping & Pre-pleating",
     desc: "Expert saree pre-pleating and draping so you look picture-perfect without the hassle",
-    images: [
-      "https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=600&h=450&fit=crop",
-      "https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=600&h=450&fit=crop",
-      "https://images.unsplash.com/photo-1604881991720-f91add269bed?w=600&h=450&fit=crop",
-    ],
+    images: [sareeDraping1, sareeDraping2],
     time: "30-45 min",
   },
   {
     title: "Henna / Mehndi Art",
     desc: "Intricate bridal and party henna designs applied at your home for weddings and celebrations",
-    images: [
-      "https://images.unsplash.com/photo-1591228127791-8e2eaef098d3?w=600&h=450&fit=crop",
-      "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=600&h=450&fit=crop",
-      "https://images.unsplash.com/photo-1595085610896-fb31cfd5524b?w=600&h=450&fit=crop",
-    ],
+    images: [henna1, henna2],
     time: "1-3 hrs",
   },
   {
     title: "Customized Celebrity-Style Garlands",
     desc: "Customized celebrity-style fresh or artificial flower garlands available for weddings and special events",
-    images: [
-      "https://images.unsplash.com/photo-1512314889357-e157c22f938d?w=600&h=450&fit=crop",
-      "https://images.unsplash.com/photo-1490750967868-88aa4f44baee?w=600&h=450&fit=crop",
-      "https://images.unsplash.com/photo-1464699908537-0954e50791ee?w=600&h=450&fit=crop",
-    ],
+    images: [garlands1, garlands2],
     time: "Pre-order only",
     badge: "Exclusive",
   },
   {
     title: "Outfit Styling",
     desc: "Professional outfit styling and coordination to ensure your entire look is cohesive and stunning",
-    images: [
-      "https://images.unsplash.com/photo-1519741497674-611481863552?w=600&h=450&fit=crop",
-      "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&h=450&fit=crop",
-      "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&h=450&fit=crop",
-    ],
-    time: "1-2 hrs",
-  },
-  {
-    title: "Jewellery Rentals",
-    desc: "Stunning traditional and contemporary jewellery sets available for rent for any occasion",
-    images: [
-      "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=600&h=450&fit=crop",
-      "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=600&h=450&fit=crop",
-      "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=600&h=450&fit=crop",
-    ],
-    time: "Flexible",
-    badge: "New",
-  },
-  {
-    title: "Hairstyling & Hairdo",
-    desc: "Elegant updos, curls, braids and event hairstyles crafted to complement your outfit",
-    images: [
-      "https://images.unsplash.com/photo-1620331311520-246422fd82f9?w=600&h=450&fit=crop",
-      "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&h=450&fit=crop",
-      "https://images.unsplash.com/photo-1560869713-7d0a29430803?w=600&h=450&fit=crop",
-    ],
+    images: [outfitStyling1, outfitStyling2],
     time: "1-2 hrs",
   },
 ];
@@ -83,6 +51,7 @@ const ImageSlider = ({ images, alt }: { images: string[]; alt: string }) => {
   const intervalRef = useRef<ReturnType<typeof setInterval> | null>(null);
 
   const startAutoplay = useCallback(() => {
+    if (images.length <= 1) return;
     intervalRef.current = setInterval(() => {
       setCurrent((prev) => (prev + 1) % images.length);
     }, 2000);
@@ -119,32 +88,34 @@ const ImageSlider = ({ images, alt }: { images: string[]; alt: string }) => {
           />
         ))}
       </div>
-      {/* Arrows */}
-      <button
-        onClick={() => goTo(-1)}
-        className="absolute left-2 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-card/80 backdrop-blur-sm flex items-center justify-center opacity-0 group-hover/slider:opacity-100 transition-opacity"
-        aria-label="Previous"
-      >
-        <ChevronLeft className="w-4 h-4 text-foreground" />
-      </button>
-      <button
-        onClick={() => goTo(1)}
-        className="absolute right-2 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-card/80 backdrop-blur-sm flex items-center justify-center opacity-0 group-hover/slider:opacity-100 transition-opacity"
-        aria-label="Next"
-      >
-        <ChevronRight className="w-4 h-4 text-foreground" />
-      </button>
-      {/* Dots */}
-      <div className="absolute bottom-2 left-1/2 -translate-x-1/2 flex gap-1.5">
-        {images.map((_, i) => (
+      {images.length > 1 && (
+        <>
           <button
-            key={i}
-            onClick={() => { stopAutoplay(); setCurrent(i); startAutoplay(); }}
-            className={`w-1.5 h-1.5 rounded-full transition-all ${i === current ? "bg-primary-foreground w-3" : "bg-primary-foreground/50"}`}
-            aria-label={`Slide ${i + 1}`}
-          />
-        ))}
-      </div>
+            onClick={() => goTo(-1)}
+            className="absolute left-2 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-card/80 backdrop-blur-sm flex items-center justify-center opacity-0 group-hover/slider:opacity-100 transition-opacity"
+            aria-label="Previous"
+          >
+            <ChevronLeft className="w-4 h-4 text-foreground" />
+          </button>
+          <button
+            onClick={() => goTo(1)}
+            className="absolute right-2 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-card/80 backdrop-blur-sm flex items-center justify-center opacity-0 group-hover/slider:opacity-100 transition-opacity"
+            aria-label="Next"
+          >
+            <ChevronRight className="w-4 h-4 text-foreground" />
+          </button>
+          <div className="absolute bottom-2 left-1/2 -translate-x-1/2 flex gap-1.5">
+            {images.map((_, i) => (
+              <button
+                key={i}
+                onClick={() => { stopAutoplay(); setCurrent(i); startAutoplay(); }}
+                className={`w-1.5 h-1.5 rounded-full transition-all ${i === current ? "bg-primary-foreground w-3" : "bg-primary-foreground/50"}`}
+                aria-label={`Slide ${i + 1}`}
+              />
+            ))}
+          </div>
+        </>
+      )}
     </div>
   );
 };
