@@ -5,7 +5,7 @@ import ProblemSection from "@/components/ProblemSection";
 import SolutionSection from "@/components/SolutionSection";
 import ServicesSection from "@/components/ServicesSection";
 import AboutSection from "@/components/AboutSection";
-import ReviewsSection from "@/components/ReviewsSection";
+
 import ProcessSection from "@/components/ProcessSection";
 import ArtistSection from "@/components/ArtistSection";
 import FAQSection from "@/components/FAQSection";
