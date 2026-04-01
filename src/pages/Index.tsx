@@ -24,7 +24,7 @@ const Index = () => {
       <SolutionSection />
       <ServicesSection />
       <AboutSection />
-      <ReviewsSection />
+      
       <ProcessSection />
       <ArtistSection />
       <GallerySection />
