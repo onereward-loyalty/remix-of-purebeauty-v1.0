@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import bridalMakeup from "@/assets/bridal-makeup-1.jpg";
+import bridalProducts from "@/assets/bridal-makeup-2.jpg";
 import sareeDraping from "@/assets/saree-draping-2.jpg";
 import garlands from "@/assets/garlands-2.jpg";
 import henna from "@/assets/henna-1.jpg";
