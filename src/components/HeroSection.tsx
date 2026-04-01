@@ -8,7 +8,7 @@ import outfitStyling2 from "@/assets/outfit-styling-2.jpg";
 import sareeDraping2 from "@/assets/saree-draping-1.jpg";
 
 const serviceImages = [
-  { label: "Make-up", image: bridalMakeup, rotation: -12 },
+  { label: "Products", image: bridalProducts, rotation: -12 },
   { label: "Saree Draping", image: sareeDraping, rotation: -3 },
   { label: "Garlands", image: garlands, rotation: 8 },
   { label: "Henna", image: henna, rotation: -18 },

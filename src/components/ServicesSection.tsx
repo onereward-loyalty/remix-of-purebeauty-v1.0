@@ -19,7 +19,7 @@ const services = [
   {
     title: "Bridal & Party Makeup",
     desc: "Complete bridal, engagement, and party makeup with airbrush and HD options, done at your home",
-    images: [bridalMakeup, bridalMakeup2],
+    images: [bridalMakeup2],
     time: "2-3 hrs",
     badge: "Most Popular",
   },
