@@ -1,12 +1,12 @@
 import { motion } from "framer-motion";
-import bridalMakeup from "@/assets/bridal-makeup-1.jpg";
+import bridalProducts from "@/assets/bridal-makeup-2.jpg";
 import henna1 from "@/assets/henna-1.jpg";
 import henna2 from "@/assets/henna-2.jpg";
 import sareeDraping from "@/assets/saree-draping-2.jpg";
 import garlands from "@/assets/garlands-2.jpg";
 
 const galleryImages = [
-  { src: bridalMakeup, alt: "Bridal Makeup Look", span: "row-span-2" },
+  { src: bridalProducts, alt: "Beauty Products", span: "row-span-2" },
   { src: henna1, alt: "Henna Art", span: "" },
   { src: sareeDraping, alt: "Saree Draping", span: "" },
   { src: henna2, alt: "Mehndi Design", span: "" },
