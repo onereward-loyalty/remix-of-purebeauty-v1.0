@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { Clock, MapPin, ChevronLeft, ChevronRight } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import bridalMakeup from "@/assets/bridal-makeup-1.jpg";
+import bridalMakeup2 from "@/assets/bridal-makeup-2.jpg";
 import sareeDraping1 from "@/assets/saree-draping-1.jpg";
 import sareeDraping2 from "@/assets/saree-draping-2.jpg";
 import henna1 from "@/assets/henna-1.jpg";
@@ -19,13 +20,13 @@ const services = [
   {
     title: "Bridal & Party Makeup",
     desc: "Complete bridal, engagement, and party makeup with airbrush and HD options, done at your home",
-    images: [bridalMakeup],
+    images: [bridalMakeup, bridalMakeup2],
     time: "2-3 hrs",
     badge: "Most Popular",
   },
   {
-    title: "Saree Draping & Pre-pleating",
-    desc: "Expert saree pre-pleating and draping so you look picture-perfect without the hassle",
+    title: "Saree Draping",
+    desc: "Expert saree draping so you look picture-perfect without the hassle",
     images: [sareeDraping1, sareeDraping2],
     time: "30-45 min",
   },
