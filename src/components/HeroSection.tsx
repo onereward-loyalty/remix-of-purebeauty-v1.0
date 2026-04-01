@@ -52,9 +52,7 @@ const HeroSection = () => {
         className="text-center relative z-20 mb-6"
       >
         <h1 className="text-4xl md:text-6xl lg:text-7xl font-display font-bold text-foreground leading-tight tracking-tight">
-          Premium Mobile
-          <br />
-          Beauty
+          Premium Mobile Beauty
           <br />
           <span className="text-accent-gradient">Services.</span>
         </h1>
