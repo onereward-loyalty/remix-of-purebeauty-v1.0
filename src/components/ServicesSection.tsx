@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 import { Clock, MapPin, ChevronLeft, ChevronRight } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
-import bridalMakeup from "@/assets/bridal-makeup-1.jpg";
 import bridalMakeup2 from "@/assets/bridal-makeup-2.jpg";
 import sareeDraping1 from "@/assets/saree-draping-1.jpg";
 import sareeDraping2 from "@/assets/saree-draping-2.jpg";
