@@ -11,7 +11,6 @@ const serviceImages = [
   { label: "Garlands", image: garlands, rotation: 8 },
   { label: "Henna", image: henna, rotation: -18 },
   { label: "Outfit Styling", image: outfitStyling, rotation: 4 },
-  
   { label: "Fashion", image: outfitStyling2, rotation: 15 },
 ];
 
