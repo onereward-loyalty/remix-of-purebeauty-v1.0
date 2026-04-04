@@ -5,7 +5,6 @@ import garlands from "@/assets/garlands-2.jpg";
 import henna from "@/assets/henna-1.jpg";
 import outfitStyling from "@/assets/outfit-styling-1.jpg";
 import outfitStyling2 from "@/assets/outfit-styling-2.jpg";
-import sareeDraping2 from "@/assets/saree-draping-1.jpg";
 
 const serviceImages = [
   { label: "Products", image: bridalProducts, rotation: -12 },
@@ -13,19 +12,17 @@ const serviceImages = [
   { label: "Garlands", image: garlands, rotation: 8 },
   { label: "Henna", image: henna, rotation: -18 },
   { label: "Outfit Styling", image: outfitStyling, rotation: 4 },
-  { label: "Saree Styling", image: sareeDraping2, rotation: 10 },
   { label: "Fashion", image: outfitStyling2, rotation: 15 },
 ];
 
 // Desktop positions (percentage-based)
 const desktopPositions = [
-  { top: "0%", left: "2%", w: "22%", h: 200 },
-  { top: "-8%", left: "30%", w: "24%", h: 230 },
-  { top: "-5%", left: "62%", w: "20%", h: 180 },
-  { top: "45%", left: "-2%", w: "20%", h: 170 },
-  { top: "40%", left: "25%", w: "25%", h: 210 },
-  { top: "48%", left: "55%", w: "18%", h: 170 },
-  { top: "20%", left: "78%", w: "20%", h: 190 },
+  { top: "0%", left: "5%", w: "22%", h: 200 },
+  { top: "-8%", left: "32%", w: "24%", h: 230 },
+  { top: "-5%", left: "64%", w: "20%", h: 180 },
+  { top: "45%", left: "2%", w: "22%", h: 190 },
+  { top: "40%", left: "30%", w: "25%", h: 210 },
+  { top: "42%", left: "62%", w: "20%", h: 180 },
 ];
 
 // Mobile: 2-column grid layout with slight offsets for organic feel
@@ -36,7 +33,6 @@ const mobileOffsets = [
   { rotation: 7 },
   { rotation: -6 },
   { rotation: 10 },
-  { rotation: -3 },
 ];
 
 const HeroSection = () => {

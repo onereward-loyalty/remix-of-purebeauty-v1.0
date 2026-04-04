@@ -8,6 +8,7 @@ import AboutSection from "@/components/AboutSection";
 
 import ProcessSection from "@/components/ProcessSection";
 import ArtistSection from "@/components/ArtistSection";
+import ReviewsSection from "@/components/ReviewsSection";
 import FAQSection from "@/components/FAQSection";
 import ContactSection from "@/components/ContactSection";
 import GallerySection from "@/components/GallerySection";
@@ -28,6 +29,7 @@ const Index = () => {
       <ProcessSection />
       <ArtistSection />
       <GallerySection />
+      <ReviewsSection />
       <FAQSection />
       <ContactSection />
       <Footer />
