@@ -33,7 +33,6 @@ const mobileOffsets = [
   { rotation: 7 },
   { rotation: -6 },
   { rotation: 10 },
-  { rotation: -3 },
 ];
 
 const HeroSection = () => {
