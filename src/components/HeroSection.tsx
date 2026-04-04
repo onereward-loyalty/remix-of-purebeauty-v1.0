@@ -16,13 +16,12 @@ const serviceImages = [
 
 // Desktop positions (percentage-based)
 const desktopPositions = [
-  { top: "0%", left: "2%", w: "22%", h: 200 },
-  { top: "-8%", left: "30%", w: "24%", h: 230 },
-  { top: "-5%", left: "62%", w: "20%", h: 180 },
-  { top: "45%", left: "-2%", w: "20%", h: 170 },
-  { top: "40%", left: "25%", w: "25%", h: 210 },
-  { top: "48%", left: "55%", w: "18%", h: 170 },
-  { top: "20%", left: "78%", w: "20%", h: 190 },
+  { top: "0%", left: "5%", w: "22%", h: 200 },
+  { top: "-8%", left: "32%", w: "24%", h: 230 },
+  { top: "-5%", left: "64%", w: "20%", h: 180 },
+  { top: "45%", left: "2%", w: "22%", h: 190 },
+  { top: "40%", left: "30%", w: "25%", h: 210 },
+  { top: "42%", left: "62%", w: "20%", h: 180 },
 ];
 
 // Mobile: 2-column grid layout with slight offsets for organic feel
