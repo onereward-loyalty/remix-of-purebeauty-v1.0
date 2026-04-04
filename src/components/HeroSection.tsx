@@ -4,8 +4,6 @@ import sareeDraping from "@/assets/saree-draping-2.jpg";
 import garlands from "@/assets/garlands-2.jpg";
 import henna from "@/assets/henna-1.jpg";
 import outfitStyling from "@/assets/outfit-styling-1.jpg";
-import outfitStyling2 from "@/assets/outfit-styling-2.jpg";
-import sareeDraping2 from "@/assets/saree-draping-1.jpg";
 
 const serviceImages = [
   { label: "Products", image: bridalProducts, rotation: -12 },
