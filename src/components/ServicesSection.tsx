@@ -24,7 +24,7 @@ const services = [
     badge: "Most Popular",
   },
   {
-    title: "Saree Draping",
+    title: "Saree Draping / Saree Prepleating",
     desc: "Expert saree draping so you look picture-perfect without the hassle",
     images: [sareeDraping1, sareeDraping2],
     time: "30-45 min",

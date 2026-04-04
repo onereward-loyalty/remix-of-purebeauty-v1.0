@@ -2,12 +2,19 @@ import { motion } from "framer-motion";
 import { Star } from "lucide-react";
 
 const reviews = [
-  { name: "Anisha Patel", service: "Bridal Makeup & Styling", initial: "A", text: "Priya came to my home for my bridal makeup and I couldn't have been happier! She made me feel so relaxed and beautiful. Every guest complimented my look!" },
-  { name: "Simran Kaur", service: "Party Makeup", initial: "S", text: "The convenience of having professional makeup done at home is priceless. Priya's attention to detail and use of quality products really shows in the results." },
-  { name: "Meera Sharma", service: "Bridal Henna", initial: "M", text: "The henna designs were absolutely stunning. Priya's artistry is next level - intricate, detailed, and she was so patient with all my requests." },
-  { name: "Deepa Nair", service: "Jewellery Rental", initial: "D", text: "Rented jewellery from Pure Beauty for my sister's wedding. Beautiful collection and Priya helped me pick the perfect pieces to match my outfit!" },
-  { name: "Riya Kapoor", service: "Full Styling Package", initial: "R", text: "I booked Priya for my engagement party. She did my makeup, hair and saree draping all at my home. Total game changer - highly recommend!" },
-  { name: "Arjun Mehta", service: "Groom Styling", initial: "A", text: "Best at-home beauty service I've ever experienced! My groom's makeup was clean and camera-ready. Priya truly understands what works for men too." },
+  { name: "Pranitha", service: "Bridal Makeup & Styling", initial: "P", text: "Priya came to my home for my bridal makeup and I couldn't have been happier! She made me feel so relaxed and beautiful. Every guest complimented my look!" },
+  { name: "Nisha", service: "Party Makeup", initial: "N", text: "The convenience of having professional makeup done at home is priceless. Priya's attention to detail and use of quality products really shows in the results." },
+  { name: "Madhura", service: "Bridal Henna", initial: "M", text: "The henna designs were absolutely stunning. Priya's artistry is next level - intricate, detailed, and she was so patient with all my requests." },
+  { name: "Sameera", service: "Jewellery Rental", initial: "S", text: "Rented jewellery from Pure Beauty for my sister's wedding. Beautiful collection and Priya helped me pick the perfect pieces to match my outfit!" },
+  { name: "Himaja", service: "Full Styling Package", initial: "H", text: "I booked Priya for my engagement party. She did my makeup, hair and saree draping all at my home. Total game changer - highly recommend!" },
+  { name: "Aruna", service: "Saree Draping", initial: "A", text: "Best at-home beauty service I've ever experienced! The saree draping was flawless and Priya made me feel like a star." },
+  { name: "Akshaya", service: "Hairstyling & Hairdo", initial: "A", text: "Priya did the most elegant hairstyle for my reception. She understood exactly what I wanted and executed it perfectly!" },
+  { name: "Vinitha", service: "Outfit Styling", initial: "V", text: "Amazing outfit styling for my engagement. Priya coordinated everything from jewellery to draping - I looked absolutely stunning!" },
+  { name: "Kadambari", service: "Bridal Makeup & Styling", initial: "K", text: "Priya's bridal package was worth every penny. She transformed me completely and I felt like a queen on my wedding day!" },
+  { name: "Rukshana", service: "Party Makeup", initial: "R", text: "Booked Priya for a family function and she did an incredible job. The makeup lasted all night and I got so many compliments!" },
+  { name: "Bhandavi", service: "Garlands", initial: "B", text: "The garlands Priya arranged for our wedding were absolutely beautiful. Fresh flowers, stunning designs - exactly what we envisioned!" },
+  { name: "Chantal", service: "Bridal Henna", initial: "C", text: "Priya's henna work is pure artistry. The intricate designs she created for my wedding were beyond my expectations. Highly recommend!" },
+  { name: "Shymala", service: "Full Styling Package", initial: "S", text: "From makeup to saree draping to hairstyling - Priya handled everything with such grace and professionalism. A true artist!" },
 ];
 
 const ReviewsSection = () => (
