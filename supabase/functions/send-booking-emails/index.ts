@@ -89,7 +89,7 @@ Deno.serve(async (req) => {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${RESEND_API_KEY}` },
         body: JSON.stringify({
-          from: 'Priya\'s Pure Beauty <bookings@ouldiigala.resend.app>',
+          from: 'Priya\'s Pure Beauty <onboarding@resend.dev>',
           to: [OWNER_EMAIL],
           subject: `New Booking Request from ${name} — ${service || 'General Inquiry'}`,
           html: ownerEmailHtml,
@@ -99,7 +99,7 @@ Deno.serve(async (req) => {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${RESEND_API_KEY}` },
         body: JSON.stringify({
-          from: 'Priya\'s Pure Beauty <bookings@ouldiigala.resend.app>',
+          from: 'Priya\'s Pure Beauty <onboarding@resend.dev>',
           to: [email],
           subject: 'Your Booking Request — Priya\'s Pure Beauty ✨',
           html: customerEmailHtml,
