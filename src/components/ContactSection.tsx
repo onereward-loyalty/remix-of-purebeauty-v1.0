@@ -83,19 +83,6 @@ const ContactSection = () => {
                 <span className="text-sm">Edmonton, Alberta & surrounding areas</span>
               </div>
             </div>
-            <div className="bg-background rounded-2xl p-6 border border-border">
-              <Quote className="w-8 h-8 text-primary mb-3" />
-              <p className="text-foreground text-sm italic leading-relaxed mb-4">
-                "Priya made my wedding day so special. Having her come to my home took away so much stress."
-              </p>
-              <div className="flex items-center gap-3">
-                <div className="w-8 h-8 rounded-full accent-gradient flex items-center justify-center text-primary-foreground font-bold text-xs">N</div>
-                <div>
-                  <p className="font-display font-semibold text-foreground text-sm">Neha Singh</p>
-                  <p className="text-muted-foreground text-xs">Bridal Makeup & Styling</p>
-                </div>
-              </div>
-            </div>
           </motion.div>
 
           <motion.form
