@@ -6,7 +6,6 @@ import logo from "@/assets/logo.png";
 const navLinks = [
   { label: "Services", href: "#services" },
   { label: "About", href: "#about" },
-  { label: "Reviews", href: "#reviews" },
   { label: "Gallery", href: "#gallery" },
   
   { label: "FAQ", href: "#faq" },
