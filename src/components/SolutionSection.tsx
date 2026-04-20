@@ -12,8 +12,8 @@ const SolutionSection = () => (
     <div className="container max-w-5xl mx-auto">
       <div className="text-center mb-14">
         <p className="section-subtitle">Our Solution</p>
-        <h2 className="text-3xl md:text-4xl font-display font-bold text-foreground whitespace-nowrap">
-          Why choose<span className="text-accent-gradient"> Pure Beauty</span>
+        <h2 className="text-3xl md:text-4xl font-display font-bold text-foreground">
+          Why choose<br className="md:hidden" /><span className="text-accent-gradient"> Pure Beauty</span>
         </h2>
       </div>
       <div className="grid md:grid-cols-3 gap-6">
