@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 import { Instagram, Star } from "lucide-react";
-
-import tanyaImg from "@/assets/tanya.jpg";
+import founderImg from "@/assets/founder.jpg";
 
 const priyaSkills = ["All kinds of Makeup", "Hairstyling & Hairdo", "Henna / Mehndi", "Saree Draping & Jewellery"];
 const tanyaSkills = ["Bridal Henna", "Traditional Designs", "Contemporary Styles", "Natural & Safe Henna"];
@@ -17,11 +16,35 @@ const ArtistSection = () => (
       </div>
 
       {/* Priya */}
-      <div className="max-w-3xl mx-auto mb-20">
+      <div className="grid md:grid-cols-5 gap-10 items-center mb-20">
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
+          initial={{ opacity: 0, scale: 0.95 }}
+          whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
+          className="md:col-span-2"
+        >
+          <div className="relative">
+            <img
+              src={founderImg}
+              alt="Priya - Beauty Expert"
+              className="rounded-2xl w-full object-cover shadow-lg"
+              loading="lazy"
+            />
+            <div className="absolute -bottom-5 -right-5 bg-card rounded-xl shadow-lg p-4 flex items-center gap-2 border border-border">
+              <div className="flex gap-0.5">
+                {[...Array(5)].map((_, i) => (
+                  <Star key={i} className="w-4 h-4 fill-primary text-primary" />
+                ))}
+              </div>
+              <span className="text-sm font-semibold text-foreground">100+ clients</span>
+            </div>
+          </div>
+        </motion.div>
+        <motion.div
+          initial={{ opacity: 0, x: 30 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true }}
+          className="md:col-span-3"
         >
           <h3 className="text-3xl font-display font-bold text-foreground mb-1">Priya</h3>
           <p className="text-primary text-sm font-medium mb-6">Founder & Lead Artist</p>
@@ -55,35 +78,11 @@ const ArtistSection = () => (
       </div>
 
       {/* Tanya */}
-      <div className="grid md:grid-cols-5 gap-10 items-center md:[direction:rtl]">
+      <div className="max-w-3xl mx-auto">
         <motion.div
-          initial={{ opacity: 0, scale: 0.95 }}
-          whileInView={{ opacity: 1, scale: 1 }}
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="md:col-span-2 md:[direction:ltr]"
-        >
-          <div className="relative">
-            <img
-              src={tanyaImg}
-              alt="Tanya - Henna Artist"
-              className="rounded-2xl w-full object-cover shadow-lg"
-              loading="lazy"
-            />
-            <div className="absolute -bottom-5 -left-5 bg-card rounded-xl shadow-lg p-4 flex items-center gap-2 border border-border">
-              <div className="flex gap-0.5">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-4 h-4 fill-primary text-primary" />
-                ))}
-              </div>
-              <span className="text-sm font-semibold text-foreground">Henna Artist</span>
-            </div>
-          </div>
-        </motion.div>
-        <motion.div
-          initial={{ opacity: 0, x: -30 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={{ once: true }}
-          className="md:col-span-3 md:[direction:ltr]"
         >
           <h3 className="text-3xl font-display font-bold text-foreground mb-1">Tanya</h3>
           <p className="text-primary text-sm font-medium mb-6">Henna & Mehndi Artist</p>
