@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Instagram, Star } from "lucide-react";
-import founderImg from "@/assets/founder.jpg";
+
 import tanyaImg from "@/assets/tanya.jpg";
 
 const priyaSkills = ["All kinds of Makeup", "Hairstyling & Hairdo", "Henna / Mehndi", "Saree Draping & Jewellery"];
