@@ -36,7 +36,18 @@ const Footer = () => (
         </div>
       </div>
       <div className="border-t border-background/10 pt-6 text-center">
-        <p className="text-background/40 text-xs">© 2024 Pure Beauty by Priya. All rights reserved.</p>
+        <p className="text-background/40 text-xs">
+          © 2026 Pure Beauty by Priya. All rights reserved. Created by{" "}
+          <a
+            href="https://eliteaistudio.ca"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-background/60 hover:text-background underline transition-colors"
+          >
+            EliteAI Studio
+          </a>
+          .
+        </p>
       </div>
     </div>
   </footer>
